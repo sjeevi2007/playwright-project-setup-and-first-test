@@ -1,0 +1,6 @@
+//playwright package :
+ A core automation engineeLets you launch browsers, open pages, click things, type, take screenshots
+ It doesnot come with functions or assertions
+ //@playwright/test package :
+ It is built on top of the core playwright package
+ Specifically designed for writing and running automated tests.
